@@ -1,0 +1,396 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ENERGY UNIVERSE — Заряди своё будущее</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- CANVAS PARTICLES -->
+  <canvas id="particles-canvas"></canvas>
+
+  <!-- PRELOADER -->
+  <div id="preloader">
+    <div class="preloader-ring"></div>
+    <div class="preloader-text">LOADING<span class="dots">...</span></div>
+  </div>
+
+  <!-- NAV -->
+  <nav id="navbar">
+    <div class="nav-logo">⚡ ENERGY<span>UNIVERSE</span></div>
+    <ul class="nav-links">
+      <li><a href="#hero">Главная</a></li>
+      <li><a href="#drinks">Напитки</a></li>
+      <li><a href="#stats">Факты</a></li>
+      <li><a href="#cta">Купить</a></li>
+    </ul>
+    <button class="nav-cta">Попробовать</button>
+  </nav>
+
+  <!-- HERO -->
+  <section id="hero">
+    <div class="hero-bg-grid"></div>
+    <div class="hero-orb orb-1"></div>
+    <div class="hero-orb orb-2"></div>
+    <div class="hero-orb orb-3"></div>
+    <div class="hero-content">
+      <div class="hero-badge">NEW DROP 2026</div>
+      <h1 class="hero-title">
+        <span class="line" data-text="ЗАРЯДИ">ЗАРЯДИ</span>
+        <span class="line glitch" data-text="СВОЁ">СВОЁ</span>
+        <span class="line">БУДУЩЕЕ</span>
+      </h1>
+      <p class="hero-sub">Линейка энергетиков нового поколения.<br>Максимальная мощность. Ноль компромиссов.</p>
+      <div class="hero-buttons">
+        <a href="#drinks" class="btn btn-primary">
+          <span>Смотреть коллекцию</span>
+          <svg viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+        </a>
+        <a href="#stats" class="btn btn-ghost">Узнать больше</a>
+      </div>
+      <div class="hero-scroll-hint">
+        <span>Scroll</span>
+        <div class="scroll-line"></div>
+      </div>
+    </div>
+    <div class="hero-can-wrapper">
+      <div class="hero-can mamontov-hero-can">
+        <div class="can-glow mamontov-glow"></div>
+        <div class="can-body mamontov-can">
+          <div class="can-label">
+            <div class="can-brand">MAMONTOV</div>
+            <div class="can-type">ENERGY</div>
+            <div class="can-accent"></div>
+          </div>
+        </div>
+        <div class="can-shadow"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TICKER -->
+  <div class="ticker-wrap">
+    <div class="ticker">
+      <span>⚡ MAMONTOV ENERGY</span>
+      <span>🔥 NOVA BURST</span>
+      <span>💀 INFERNO X</span>
+      <span>🌀 CYBER PULSE</span>
+      <span>❄️ ARCTIC STORM</span>
+      <span>☠️ VENOM RUSH</span>
+      <span>⚡ MAMONTOV ENERGY</span>
+      <span>🔥 NOVA BURST</span>
+      <span>💀 INFERNO X</span>
+      <span>🌀 CYBER PULSE</span>
+      <span>❄️ ARCTIC STORM</span>
+      <span>☠️ VENOM RUSH</span>
+    </div>
+  </div>
+
+  <!-- DRINKS SECTION -->
+  <section id="drinks">
+    <div class="section-header">
+      <div class="section-tag">КОЛЛЕКЦИЯ</div>
+      <h2 class="section-title">Выбери <em>свой</em> заряд</h2>
+      <p class="section-sub">Каждый напиток — это уникальная формула максимальной энергии</p>
+    </div>
+
+    <div class="drinks-grid">
+
+      <!-- MAMONTOV -->
+      <div class="drink-card featured" data-color="#FF6B00" style="--card-color:#FF6B00;--card-glow:rgba(255,107,0,0.4)">
+        <div class="card-bg-effect"></div>
+        <div class="card-badge">⭐ ХЕДЛАЙНЕР</div>
+        <div class="drink-can-wrap">
+          <div class="drink-can mamontov">
+            <div class="can-shine"></div>
+            <div class="can-stripe s1"></div>
+            <div class="can-stripe s2"></div>
+            <div class="dc-brand">MAMONTOV</div>
+            <div class="dc-type">ENERGY</div>
+            <div class="dc-tusk">🦣</div>
+          </div>
+        </div>
+        <div class="card-info">
+          <h3>MAMONTOV Energy</h3>
+          <p class="drink-tagline">«Сила древних, скорость будущего»</p>
+          <div class="drink-tags">
+            <span>🦣 Mammoth Power</span>
+            <span>⚡ 400mg кофеин</span>
+            <span>🍊 Цитрус-тайга</span>
+          </div>
+          <div class="drink-stats">
+            <div class="dstat"><span class="dstat-val" data-val="400">0</span><span class="dstat-unit">мг</span><span class="dstat-lbl">кофеин</span></div>
+            <div class="dstat"><span class="dstat-val" data-val="5">0</span><span class="dstat-unit">ч</span><span class="dstat-lbl">заряд</span></div>
+            <div class="dstat"><span class="dstat-val" data-val="550">0</span><span class="dstat-unit">мл</span><span class="dstat-lbl">объём</span></div>
+          </div>
+          <button class="card-btn">Заказать — 249₽</button>
+        </div>
+      </div>
+
+      <!-- NOVA BURST -->
+      <div class="drink-card" data-color="#00D4FF" style="--card-color:#00D4FF;--card-glow:rgba(0,212,255,0.35)">
+        <div class="card-bg-effect"></div>
+        <div class="drink-can-wrap">
+          <div class="drink-can nova">
+            <div class="can-shine"></div>
+            <div class="dc-brand">NOVA</div>
+            <div class="dc-type">BURST</div>
+            <div class="dc-icon">✦</div>
+          </div>
+        </div>
+        <div class="card-info">
+          <h3>NOVA BURST</h3>
+          <p class="drink-tagline">«Взрыв галактической энергии»</p>
+          <div class="drink-tags">
+            <span>🌌 Cosmic Blend</span>
+            <span>⚡ 320mg кофеин</span>
+            <span>🫐 Черника-небо</span>
+          </div>
+          <div class="drink-stats">
+            <div class="dstat"><span class="dstat-val" data-val="320">0</span><span class="dstat-unit">мг</span><span class="dstat-lbl">кофеин</span></div>
+            <div class="dstat"><span class="dstat-val" data-val="4">0</span><span class="dstat-unit">ч</span><span class="dstat-lbl">заряд</span></div>
+            <div class="dstat"><span class="dstat-val" data-val="500">0</span><span class="dstat-unit">мл</span><span class="dstat-lbl">объём</span></div>
+          </div>
+          <button class="card-btn">Заказать — 199₽</button>
+        </div>
+      </div>
+
+      <!-- INFERNO X -->
+      <div class="drink-card" data-color="#FF2244" style="--card-color:#FF2244;--card-glow:rgba(255,34,68,0.35)">
+        <div class="card-bg-effect"></div>
+        <div class="drink-can-wrap">
+          <div class="drink-can inferno">
+            <div class="can-shine"></div>
+            <div class="dc-brand">INFERNO</div>
+            <div class="dc-type">X</div>
+            <div class="dc-icon">🔥</div>
+          </div>
+        </div>
+        <div class="card-info">
+          <h3>INFERNO X</h3>
+          <p class="drink-tagline">«Адское пламя в каждом глотке»</p>
+          <div class="drink-tags">
+            <span>🔥 Hell Formula</span>
+            <span>⚡ 480mg кофеин</span>
+            <span>🌶️ Чили-манго</span>
+          </div>
+          <div class="drink-stats">
+            <div class="dstat"><span class="dstat-val" data-val="480">0</span><span class="dstat-unit">мг</span><span class="dstat-lbl">кофеин</span></div>
+            <div class="dstat"><span class="dstat-val" data-val="6">0</span><span class="dstat-unit">ч</span><span class="dstat-lbl">заряд</span></div>
+            <div class="dstat"><span class="dstat-val" data-val="500">0</span><span class="dstat-unit">мл</span><span class="dstat-lbl">объём</span></div>
+          </div>
+          <button class="card-btn">Заказать — 219₽</button>
+        </div>
+      </div>
+
+      <!-- CYBER PULSE -->
+      <div class="drink-card" data-color="#00FF88" style="--card-color:#00FF88;--card-glow:rgba(0,255,136,0.35)">
+        <div class="card-bg-effect"></div>
+        <div class="drink-can-wrap">
+          <div class="drink-can cyber">
+            <div class="can-shine"></div>
+            <div class="dc-brand">CYBER</div>
+            <div class="dc-type">PULSE</div>
+            <div class="dc-icon">⬡</div>
+          </div>
+        </div>
+        <div class="card-info">
+          <h3>CYBER PULSE</h3>
+          <p class="drink-tagline">«Цифровой импульс реальности»</p>
+          <div class="drink-tags">
+            <span>🤖 Neural Boost</span>
+            <span>⚡ 280mg кофеин</span>
+            <span>🍃 Матча-техно</span>
+          </div>
+          <div class="drink-stats">
+            <div class="dstat"><span class="dstat-val" data-val="280">0</span><span class="dstat-unit">мг</span><span class="dstat-lbl">кофеин</span></div>
+            <div class="dstat"><span class="dstat-val" data-val="4">0</span><span class="dstat-unit">ч</span><span class="dstat-lbl">заряд</span></div>
+            <div class="dstat"><span class="dstat-val" data-val="450">0</span><span class="dstat-unit">мл</span><span class="dstat-lbl">объём</span></div>
+          </div>
+          <button class="card-btn">Заказать — 189₽</button>
+        </div>
+      </div>
+
+      <!-- ARCTIC STORM -->
+      <div class="drink-card" data-color="#88CCFF" style="--card-color:#88CCFF;--card-glow:rgba(136,204,255,0.35)">
+        <div class="card-bg-effect"></div>
+        <div class="drink-can-wrap">
+          <div class="drink-can arctic">
+            <div class="can-shine"></div>
+            <div class="dc-brand">ARCTIC</div>
+            <div class="dc-type">STORM</div>
+            <div class="dc-icon">❄</div>
+          </div>
+        </div>
+        <div class="card-info">
+          <h3>ARCTIC STORM</h3>
+          <p class="drink-tagline">«Ледяная ярость Севера»</p>
+          <div class="drink-tags">
+            <span>❄️ Cryo Boost</span>
+            <span>⚡ 250mg кофеин</span>
+            <span>🍋 Лимон-мята</span>
+          </div>
+          <div class="drink-stats">
+            <div class="dstat"><span class="dstat-val" data-val="250">0</span><span class="dstat-unit">мг</span><span class="dstat-lbl">кофеин</span></div>
+            <div class="dstat"><span class="dstat-val" data-val="3">0</span><span class="dstat-unit">ч</span><span class="dstat-lbl">заряд</span></div>
+            <div class="dstat"><span class="dstat-val" data-val="500">0</span><span class="dstat-unit">мл</span><span class="dstat-lbl">объём</span></div>
+          </div>
+          <button class="card-btn">Заказать — 179₽</button>
+        </div>
+      </div>
+
+      <!-- VENOM RUSH -->
+      <div class="drink-card" data-color="#AA00FF" style="--card-color:#AA00FF;--card-glow:rgba(170,0,255,0.35)">
+        <div class="card-bg-effect"></div>
+        <div class="drink-can-wrap">
+          <div class="drink-can venom">
+            <div class="can-shine"></div>
+            <div class="dc-brand">VENOM</div>
+            <div class="dc-type">RUSH</div>
+            <div class="dc-icon">☠</div>
+          </div>
+        </div>
+        <div class="card-info">
+          <h3>VENOM RUSH</h3>
+          <p class="drink-tagline">«Яд, который даёт жизнь»</p>
+          <div class="drink-tags">
+            <span>🐍 Toxic Power</span>
+            <span>⚡ 360mg кофеин</span>
+            <span>🍇 Тёмный виноград</span>
+          </div>
+          <div class="drink-stats">
+            <div class="dstat"><span class="dstat-val" data-val="360">0</span><span class="dstat-unit">мг</span><span class="dstat-lbl">кофеин</span></div>
+            <div class="dstat"><span class="dstat-val" data-val="5">0</span><span class="dstat-unit">ч</span><span class="dstat-lbl">заряд</span></div>
+            <div class="dstat"><span class="dstat-val" data-val="500">0</span><span class="dstat-unit">мл</span><span class="dstat-lbl">объём</span></div>
+          </div>
+          <button class="card-btn">Заказать — 209₽</button>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- STATS SECTION -->
+  <section id="stats">
+    <div class="stats-inner">
+      <div class="section-header">
+        <div class="section-tag">ЦИФРЫ</div>
+        <h2 class="section-title">Нас <em>выбирают</em></h2>
+      </div>
+      <div class="stats-grid">
+        <div class="stat-item">
+          <div class="stat-icon">⚡</div>
+          <div class="stat-number" data-val="2400000">0</div>
+          <div class="stat-label">банок продано</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-icon">🌍</div>
+          <div class="stat-number" data-val="47">0</div>
+          <div class="stat-label">стран поставки</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-icon">🏆</div>
+          <div class="stat-number" data-val="12">0</div>
+          <div class="stat-label">наград индустрии</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-icon">💯</div>
+          <div class="stat-number" data-val="98">0</div>
+          <div class="stat-label">% довольных</div>
+        </div>
+      </div>
+    </div>
+    <div class="stats-wave">
+      <svg viewBox="0 0 1440 120" preserveAspectRatio="none">
+        <path d="M0,60 C360,120 1080,0 1440,60 L1440,120 L0,120 Z" fill="#0d0d0d"/>
+      </svg>
+    </div>
+  </section>
+
+  <!-- MAMONTOV SPOTLIGHT -->
+  <section id="mamontov-spotlight">
+    <div class="spot-left">
+      <div class="spot-badge">ФЛАГМАН ЛИНЕЙКИ</div>
+      <h2>MAMONTOV<br/><span>Energy</span></h2>
+      <p>Разработан совместно с нутрициологами и спортивными учёными. Формула «Mammoth Surge» обеспечивает постепенное высвобождение энергии на протяжении 5 часов без резкого спада.</p>
+      <ul class="spot-features">
+        <li><span class="feat-icon">🦣</span> Экстракт корня женьшеня сибирского</li>
+        <li><span class="feat-icon">⚡</span> 400мг натурального кофеина</li>
+        <li><span class="feat-icon">🧬</span> Комплекс витаминов B3, B6, B12</li>
+        <li><span class="feat-icon">💧</span> Электролиты для гидратации</li>
+        <li><span class="feat-icon">🌿</span> Без сахара. Без ГМО.</li>
+      </ul>
+      <button class="btn btn-primary">Купить MAMONTOV — 249₽</button>
+    </div>
+    <div class="spot-right">
+      <div class="spot-can-scene">
+        <div class="spot-ring r1"></div>
+        <div class="spot-ring r2"></div>
+        <div class="spot-ring r3"></div>
+        <div class="spot-can-3d">
+          <div class="sc-body">
+            <div class="sc-label">
+              <div class="sc-brand">MAMONTOV</div>
+              <div class="sc-sub">ENERGY</div>
+              <div class="sc-tusk">🦣</div>
+              <div class="sc-tagline">MAMMOTH SURGE FORMULA</div>
+            </div>
+          </div>
+          <div class="sc-top"></div>
+          <div class="sc-bottom"></div>
+        </div>
+        <div class="spark-container">
+          <div class="spark"></div><div class="spark"></div><div class="spark"></div>
+          <div class="spark"></div><div class="spark"></div><div class="spark"></div>
+          <div class="spark"></div><div class="spark"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA SECTION -->
+  <section id="cta">
+    <div class="cta-inner">
+      <div class="cta-glow"></div>
+      <div class="section-tag">АКЦИЯ</div>
+      <h2>Попробуй все 6<br/><em>вкусов бесплатно</em></h2>
+      <p>Закажи пробный набор из всех 6 напитков всего за 499₽ вместо 1245₽.<br/>Доставка за 24 часа по всей России.</p>
+      <div class="cta-pack">
+        <div class="cta-can mamontov-mini"></div>
+        <div class="cta-can nova-mini"></div>
+        <div class="cta-can inferno-mini"></div>
+        <div class="cta-can cyber-mini"></div>
+        <div class="cta-can arctic-mini"></div>
+        <div class="cta-can venom-mini"></div>
+      </div>
+      <div class="cta-price">
+        <span class="old-price">1245₽</span>
+        <span class="new-price">499₽</span>
+        <span class="discount-badge">−60%</span>
+      </div>
+      <button class="btn btn-primary btn-large pulse-btn">Получить набор сейчас</button>
+      <p class="cta-note">⏱ Акция действует ещё <span id="countdown">23:47:12</span></p>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer-inner">
+      <div class="footer-logo">⚡ ENERGY<span>UNIVERSE</span></div>
+      <p class="footer-tagline">Заряди своё будущее сегодня</p>
+      <div class="footer-links">
+        <a href="#">О нас</a>
+        <a href="#">Состав</a>
+        <a href="#">Доставка</a>
+        <a href="#">Контакты</a>
+      </div>
+      <p class="footer-note">18+ Употребляй ответственно. Не рекомендуется при беременности и сердечно-сосудистых заболеваниях.</p>
+      <p class="footer-copy">© 2026 Energy Universe. Все права защищены.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
